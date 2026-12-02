@@ -1,12 +1,12 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Ascension Tooltip
 ## Notes: Enhanced WOW Tooltips - Show all modifier for abilities and tooltip size modifier.
 ## Author: AkaDoctorCode
 ## Category: Tooltip
 ## Version: @project-version@
 ## SavedVariables: AscensionTooltipDB
-## RequiredDeps: AscensionSuit
-## IconTexture: Interface\AddOns\AscensionTooltip\Media\AkaDoctorCode.png
+## RequiredDeps: AscensionFactory
+## IconTexture: Interface\AddOns\AscensionTooltip\Media\AkaDoctorCode.jpeg
 ## X-Curse-Project-ID: 1404712
 ## X-Wago-ID: b6mvV4KP
 
